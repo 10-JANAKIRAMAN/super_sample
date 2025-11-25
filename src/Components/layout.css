@@ -1,0 +1,32 @@
+/* --- Layout --- */
+.layout-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #f5f7fa;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.page-content {
+  padding: 30px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

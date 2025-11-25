@@ -1,0 +1,9 @@
+.page-title { font-size: 28px; font-weight:700; margin-bottom:12px; color:var(--text); }
+.table-wrap { background: var(--card); padding:12px; border-radius:10px; overflow:auto; }
+.table { width:100%; border-collapse:collapse; }
+.table th, .table td { padding:12px; text-align:left; border-bottom:1px solid rgba(255,255,255,0.02); }
+.table th { color:var(--muted); font-weight:600; font-size:13px; }
+.table tr:hover { background: rgba(255,255,255,0.01); }
+.pagination { display:flex; gap:12px; align-items:center; margin-top:12px; }
+.btn { background:transparent; border-radius:8px; padding:8px 10px; border:0; color:var(--text); cursor:pointer; }
+.btn:disabled { opacity:0.4; cursor:not-allowed; }

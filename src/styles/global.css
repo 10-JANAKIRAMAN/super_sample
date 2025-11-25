@@ -1,0 +1,187 @@
+/* ================================
+   THEME VARIABLES
+================================ */
+:root {
+  --bg: #0f1724;
+  --panel: #0b1220;
+  --card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  --muted: #9aa4b2;
+  --text: #e6eef8;
+  --glass: rgba(255,255,255,0.05);
+
+  --border: rgba(255,255,255,0.08);
+  --radius: 14px;
+  --transition: 0.25s ease;
+}
+
+:root.light {
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --text: #0f1724;
+  --glass: rgba(0,0,0,0.03);
+
+  --border: rgba(0,0,0,0.08);
+}
+
+/* ================================
+   GLOBAL RESETS
+================================ */
+* {
+  box-sizing: border-box;
+  transition: background var(--transition), color var(--transition), border var(--transition);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+/* ================================
+   LAYOUT
+================================ */
+.app-root {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.main-area {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--panel);
+  border-left: 1px solid var(--border);
+}
+
+.content-area {
+  padding: 28px;
+  overflow-y: auto;
+}
+
+/* ================================
+   CARDS
+================================ */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: var(--radius);
+  backdrop-filter: blur(8px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.25);
+}
+
+/* ================================
+   TABLE STYLES
+================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+thead {
+  background: var(--glass);
+  backdrop-filter: blur(6px);
+}
+
+th,
+td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--text);
+}
+
+tbody tr:hover {
+  background: var(--glass);
+}
+
+/* ================================
+   SKELETON LOADERS
+================================ */
+.s-line {
+  height: 12px;
+  border-radius: 6px;
+  margin: 8px 0;
+  background: var(--glass);
+}
+
+.s-title {
+  width: 70%;
+  height: 16px;
+}
+
+.s-body {
+  width: 100%;
+  height: 56px;
+}
+
+.table-skel-row {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.s-box {
+  flex: 1;
+  height: 14px;
+  border-radius: 6px;
+  background: var(--glass);
+}
+
+/* ================================
+   SCROLLBAR
+================================ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .app-root {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .content-area {
+    padding: 16px;
+  }
+}

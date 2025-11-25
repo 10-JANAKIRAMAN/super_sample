@@ -1,0 +1,14 @@
+.page-title { font-size:28px; font-weight:700; margin-bottom:12px; color:var(--text); }
+.hero { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; gap:16px; }
+.hero-title { font-size:24px; margin:0; }
+.metrics { display:flex; gap:16px; margin-bottom:18px; }
+.metric { background:var(--card); padding:16px; border-radius:12px; width:220px; box-shadow:0 10px 30px rgba(2,6,23,0.5); transition: transform .18s ease; }
+.metric:hover { transform: translateY(-6px); }
+.metric-title { color:var(--muted); font-size:13px; }
+.metric-value { font-size:22px; font-weight:700; margin-top:8px; }
+.cards-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap:14px; }
+.card { background:var(--card); padding:14px; border-radius:12px; box-shadow:0 10px 30px rgba(2,6,23,0.45); transition: transform .18s ease; }
+.card:hover { transform: translateY(-8px); box-shadow:0 18px 40px rgba(2,6,23,0.6); }
+.card-title { font-size:16px; font-weight:700; margin-bottom:8px; }
+.card-body { color:var(--muted); }
+.skeleton .s-line { background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.05), rgba(255,255,255,0.02)); }

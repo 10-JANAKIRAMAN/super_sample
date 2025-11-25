@@ -1,0 +1,14 @@
+/* light/dark toggle button styles */
+.dark-toggle {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.1);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+body.dark .dark-toggle {
+  background: #222;
+  color: #fff;
+  border-color: rgba(255,255,255,0.12);
+}
